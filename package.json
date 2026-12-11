@@ -1,0 +1,11 @@
+{
+  "name": "codespace-link-refresher",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node refresh-codespace.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0"
+  }
+}
