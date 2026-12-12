@@ -8,8 +8,10 @@ Opens each configured page in headless Chromium and reloads it every 10 seconds.
 python -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m playwright install chromium
+python -m playwright install --with-deps chromium
 ```
+
+`--with-deps` also installs the Linux libraries Chromium needs in Codespaces.
 
 ## Run
 
